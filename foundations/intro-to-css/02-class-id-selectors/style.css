@@ -1,1 +1,23 @@
 /* Add CSS Styling */
+.pink {
+    background-color:rgb(244, 128, 151) ;
+    font-family:Verdana, DejaVu Sans, sans-serif ;
+}
+
+.large {
+    font-size: 24px;
+}
+
+#blue-text {
+    color:rgb(0, 110, 255) ;
+    font-size: 36px;
+}
+
+#lightgreen {
+    background-color: rgb(196, 246, 146);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* In the solution it is shown that font-size 24 appears twice and can be grouped into
+an additional class */
