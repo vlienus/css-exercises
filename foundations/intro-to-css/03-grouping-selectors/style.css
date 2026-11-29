@@ -1,1 +1,15 @@
 /* Add CSS Styling */
+.yes {
+    background-color: black;
+    color:white;
+}
+
+.no {
+    background-color: yellow;
+}
+
+.yes,
+.no {
+    font-family: Helvetica, Times New Roman, sans-serif;
+    font-size: 28px;
+}
